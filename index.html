@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FitLife Gym</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<header class="navbar">
+    <h2>💪 Himanshu's FitLife</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section id="home" class="hero">Z
+    <h1>Transform Your Body</h1>
+    <p>Join FitLife Gym and achieve your dream fitness goals.</p>
+    <button onclick="joinNow()">Join Now</button>
+</section>
+
+<!-- Services -->
+<section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="cards">
+
+        <div class="card">
+            ">
+            <h3>Personal Training</h3>
+            <p>Expert trainers to guide your fitness journey.</p>
+        </div>
+
+        <div class="card">
+           
+            <h3>Yoga Classes</h3>
+            <p>Relax your mind and body with yoga sessions.</p>
+        </div>
+
+        <div class="card">
+            
+            <h3>Cardio Programs</h3>
+            <p>Boost stamina with high-energy workouts.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="return submitForm()">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 FitLife Gym</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
